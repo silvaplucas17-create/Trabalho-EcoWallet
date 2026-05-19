@@ -1,0 +1,2 @@
+Receita;Ida ao trabalho;20.0;2026-05-16;TRANSPORTE
+Receita;pizza;65.0;2026-05-09;ALIMENTACAO

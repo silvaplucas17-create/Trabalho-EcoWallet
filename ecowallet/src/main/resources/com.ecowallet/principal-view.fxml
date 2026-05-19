@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane prefHeight="600.0" prefWidth="900.0"
+            xmlns="http://javafx.com/javafx/21"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="com.ecowallet.controller.PrincipalController">
+
+    <children>
+
+        <VBox spacing="15.0"
+              AnchorPane.topAnchor="20.0"
+              AnchorPane.leftAnchor="20.0"
+              AnchorPane.rightAnchor="20.0"
+              AnchorPane.bottomAnchor="20.0">
+
+            <Label text="EcoWallet"
+                   style="-fx-font-size: 28px; -fx-font-weight: bold;" />
+
+            <HBox spacing="10.0">
+
+                <VBox spacing="5.0">
+                    <Label text="Descrição"/>
+                    <TextField fx:id="txtDescricao"
+                               prefWidth="180"/>
+                </VBox>
+
+                <VBox spacing="5.0">
+                    <Label text="Valor"/>
+                    <TextField fx:id="txtValor"
+                               prefWidth="120"/>
+                </VBox>
+
+                <VBox spacing="5.0">
+                    <Label text="Categoria"/>
+                    <ComboBox fx:id="comboCategoria"
+                              prefWidth="150"/>
+                </VBox>
+
+                <VBox spacing="5.0">
+                    <Label text="Data"/>
+                    <DatePicker fx:id="datePicker"
+                                prefWidth="150"/>
+                </VBox>
+
+            </HBox>
+
+            <HBox spacing="10.0">
+
+                <Button text="Adicionar"
+                        onAction="#adicionarTransacao"
+                        prefWidth="120"/>
+
+                <Button text="Remover"
+                        onAction="#removerTransacao"
+                        prefWidth="120"/>
+
+            </HBox>
+
+            <Label fx:id="lblSaldo"
+                   text="Saldo: R$ 0.00"
+                   style="-fx-font-size: 22px; -fx-font-weight: bold;" />
+
+            <TableView fx:id="tabela"
+                       prefHeight="400">
+
+                <columns>
+
+                    <TableColumn fx:id="colDescricao"
+                                 text="Descrição"
+                                 prefWidth="300"/>
+
+                    <TableColumn fx:id="colValor"
+                                 text="Valor"
+                                 prefWidth="150"/>
+
+                    <TableColumn fx:id="colCategoria"
+                                 text="Categoria"
+                                 prefWidth="180"/>
+
+                    <TableColumn fx:id="colData"
+                                 text="Data"
+                                 prefWidth="180"/>
+
+                </columns>
+
+            </TableView>
+
+        </VBox>
+
+    </children>
+
+</AnchorPane>

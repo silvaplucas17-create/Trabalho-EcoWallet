@@ -1,0 +1,9 @@
+com\ecowallet\controller\PrincipalController.class
+com\ecowallet\persistence\PersistenciaService.class
+com\ecowallet\model\Categoria.class
+com\ecowallet\model\Despesa.class
+com\ecowallet\model\GerenciadorFinancas.class
+com\ecowallet\factory\TransacaoFactory.class
+com\ecowallet\MainApp.class
+com\ecowallet\model\Transacao.class
+com\ecowallet\model\Receita.class
